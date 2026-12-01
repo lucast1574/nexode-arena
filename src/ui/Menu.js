@@ -531,7 +531,7 @@ const TEMPLATE = /* html */`
     <div class="sub"></div>
   </div>
   <div class="online-entry">
-    <label for="operator-name">Tu nombre</label>
+    <label for="operator-name"><strong>Tu nombre</strong></label>
     <input id="operator-name" name="operator" minlength="2" maxlength="20" required autocomplete="nickname" placeholder="Escribe tu nombre" spellcheck="false" aria-describedby="online-status">
     <p id="online-status" role="status"></p>
   </div>
@@ -551,7 +551,7 @@ const TEMPLATE = /* html */`
   <div class="build-stamp"></div>
 </div>
 <div class="panel">
-  <h2>Settings</h2>
+  <h2>Ajustes</h2>
   <div class="body"></div>
 </div>
 `;
