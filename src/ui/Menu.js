@@ -431,7 +431,7 @@ export class Menu {
     this.dom.eyebrow.textContent = 'Cooperativo — Suq Al-Rimal';
     this.dom.title.textContent = 'NEXODE ARENA';
     this.dom.sub.textContent = 'Una sola sala para todos. Entra con tus amigos, forma equipo y combate contra seis bots en el mismo mapa.';
-    this.dom.btnPrimary.querySelector('span').textContent = 'Entrar a la sala';
+    this.dom.btnPrimary.querySelector('span').textContent = 'Jugar en cooperativo';
     this.el.querySelector('.online-entry').hidden = false;
     this.el.querySelector('#mi-practice').hidden = false;
     this.setOnlineStatus('Sala pública · sin límite de jugadores · 6 bots que reaparecen');
