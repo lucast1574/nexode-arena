@@ -551,7 +551,7 @@ const TEMPLATE = /* html */`
   <div class="build-stamp"></div>
 </div>
 <div class="panel">
-  <h2>Ajustes</h2>
+  <h2>Ajustes de Arena</h2>
   <div class="body"></div>
 </div>
 `;
