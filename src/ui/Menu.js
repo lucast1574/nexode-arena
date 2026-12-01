@@ -537,7 +537,7 @@ const TEMPLATE = /* html */`
   </div>
   <div class="menu-list">
     <button class="menu-item" id="mi-primary"><span>Deploy</span><span class="hint">ENTER</span></button>
-    <button class="menu-item" id="mi-settings"><span>Settings</span><span class="hint">O</span></button>
+    <button class="menu-item" id="mi-settings"><span>Ajustes</span><span class="hint">O</span></button>
     <button class="menu-item" id="mi-practice"><span>Practicar sin conexión</span><span class="hint">SOLO</span></button>
     <button class="menu-item" id="mi-restart"><span>Restart match</span><span class="hint"></span></button>
     <button class="menu-item" id="mi-quit"><span>Abandon match</span><span class="hint"></span></button>
