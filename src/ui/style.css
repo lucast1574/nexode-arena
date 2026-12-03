@@ -10,8 +10,8 @@
   --ink: #e8e4dc;
   --ink-dim: #9a958c;
   --ink-faint: #5d5a55;
-  --accent: #e8613c;
-  --accent-soft: #ff8a5c;
+  --accent: #39FF14;
+  --accent-soft: #7fff5c;
   --team-a: #4fa8d8;
   --team-b: #e05a3c;
   --good: #7fc46b;
@@ -625,7 +625,7 @@ input[type="range"]::-moz-range-thumb {
   background: var(--ink-faint);
   transition: transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1), background 140ms;
 }
-.toggle.on { background: rgba(232, 97, 60, 0.2); border-color: var(--accent); }
+.toggle.on { background: rgba(57, 255, 20, 0.2); border-color: var(--accent); }
 .toggle.on::after { transform: translateX(20px); background: var(--accent); }
 
 .bind-row {
@@ -683,7 +683,7 @@ input[type="range"]::-moz-range-thumb {
   font-variant-numeric: tabular-nums;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
-.board tr.self td { color: #fff; font-weight: 600; background: rgba(232, 97, 60, 0.08); }
+.board tr.self td { color: #fff; font-weight: 600; background: rgba(57, 255, 20, 0.08); }
 .board tr.team-a td:first-child { color: var(--team-a); }
 .board tr.team-b td:first-child { color: var(--team-b); }
 .board tr.self td:first-child { color: #fff; }
